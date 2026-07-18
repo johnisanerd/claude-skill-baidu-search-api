@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-baidu-search-api",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Get structured Baidu search results as JSON with the Apify Baidu Search Scraper.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-baidu-search-api",
+      "source": "./apify-baidu-search-api",
+      "skills": "./",
+      "description": "Get Baidu search results as structured JSON without a Chinese account. One item per SERP page with organic results (position, title, link), related searches, people also search for, and top searches, filtered by device, language, and time period.",
+      "keywords": ["apify", "baidu", "baidu-api", "serp", "search-api", "scraper", "json", "china", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
